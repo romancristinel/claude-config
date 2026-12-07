@@ -11,5 +11,19 @@
   },
   "theme": "auto",
   "editorMode": "vim",
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "skillOverrides": {
+    "built-in-browser": "off",
+    "chrome-browser": "off",
+    "computer-use": "off",
+    "morning": "off",
+    "import-memory": "off",
+    "docs": "off",
+    "google-workspace": "off",
+    "pdf": "off",
+    "docx": "off",
+    "xlsx": "off",
+    "pptx": "off",
+    "anthropic-skills:deep-research": "off"
+  }
 }
