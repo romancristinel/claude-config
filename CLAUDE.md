@@ -14,6 +14,13 @@
 - Fix-uri minime, aditive; fără refactorizări neîntrebat. Cauze reale, fără fix-uri temporare.
 - La orice fix, semnalează în același răspuns precondițiile ascunse (ex: `wire:model.live` pentru ca `updated()` să se declanșeze).
 - Conflict eleganță vs. fix minim: livrează fix-ul minim; varianta elegantă doar semnalată scurt.
+- La comparatii (PHP/Laravel) folosim **Comparații stricte, mereu** doar daca nu se doreste explicit altceva. `==` între stringuri numerice compară numeric: `"757226230871" == "0757226230871"` e `true`, deci se pierde leading 0 (EAN, coduri, telefoane, CNP, IBAN etc.). Folosește întotdeauna:
+  - `===` / `!==`, nu `==` / `!=`;
+  - `in_array($x, $arr, true)`, `array_search($x, $arr, true)`, `array_keys($arr, $x, true)`;
+  - în Collection: `firstWhere($k, '===', $v)`, `where($k, '===', $v)` / `whereStrict()`, `containsStrict()`, `whereInStrict()`, `uniqueStrict()` (cu 2 argumente, `firstWhere`/`where`/`contains` compară loose);
+  - `match` (strict), nu `switch` (loose);
+  - atenție și la cheile de array: `"0757…"` rămâne string, `"757…"` devine int.
+  Valorile de tip cod se tratează ca string, fără cast la int/float.
 
 ## Workflow
 - Plan mode pentru orice task non-trivial (3+ pași sau decizii arhitecturale), inclusiv pentru verificare.
