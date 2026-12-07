@@ -1,4 +1,6 @@
+.idea/
 dist/
+
 *.bak.*
 # stare internă Claude Code (cache skills din cont claude.ai + coș)
 skills/synced/

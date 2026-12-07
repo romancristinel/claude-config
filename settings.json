@@ -3,6 +3,7 @@
   "permissions": {
     "defaultMode": "auto"
   },
+  "enabledPlugins": {},
   "modelSettings": {},
   "voice": {
     "enabled": true,
@@ -10,8 +11,5 @@
   },
   "theme": "auto",
   "editorMode": "vim",
-  "voiceEnabled": true,
-  "enabledPlugins": {
-    "slack@claude-plugins-official": true
-  }
+  "voiceEnabled": true
 }
