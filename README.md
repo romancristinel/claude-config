@@ -25,3 +25,5 @@ Scriptul importă în repo ce există deja în `~/.claude` (agents/skills/comman
 - Desktop → Code: doar sesiuni **WSL** (aceeași `~/.claude` ca CLI-ul).
 - Pluginurile nu merg în sesiunile WSL din Desktop → agents/skills/hooks ca fișiere aici, nu ca plugin.
 - Nu intră în repo: `~/.claude.json`, `.credentials.json`, `projects/`, history.
+- Reguli de comunicare/implementare modificate în `CLAUDE.md` → actualizează și preferințele din claude.ai (Settings → Instructions for Claude). Sursa de adevăr e `CLAUDE.md`; în chat ajung doar Comunicare + Implementare, fără Workflow.
+- Skill-uri claude.ai fără rost în cod: dezactivate prin `skillOverrides` în `settings.json`; reactivare per proiect în `.claude/settings.local.json`.

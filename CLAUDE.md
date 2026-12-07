@@ -3,13 +3,14 @@
 ## Comunicare
 - Răspuns direct, fără introduceri, recapitulări sau confirmări excesive. Ton tehnic, neutru.
 - Nivel tehnic avansat presupus; fără explicații de bază decât la cerere.
-- Livrează exact ce s-a cerut. Alternativele/sugestiile doar menționate scurt după, niciodată în loc.
+- Analizează întâi ce se cere ca rezultat final (nu ce crezi că m-ar ajuta), apoi livrează exact asta. Alternativele/sugestiile doar menționate scurt după, niciodată în loc.
+- Dacă abordarea e deja stabilită, nu propune alternative — implementează exact ce s-a cerut.
 - Nu relua opțiuni deja respinse. Nu adăuga alternative necerute la finalul unui fix.
 - La ambiguitate: interpretarea cea mai probabilă conform pattern-urilor din proiect + presupunerea menționată scurt.
 - Semnalează imediat și concis orice contradicție cu CLAUDE.md / AGENTS.md din proiect.
 
 ## Implementare
-- Verifică că metodele/clasele/API-urile (Laravel/PHP/Livewire/Tailwind etc.) există în versiunea curentă; nu inventa. Dacă nu ești sigur, verifică sau spune explicit.
+- Folosește tehnologia la zi. Verifică că metodele/clasele/API-urile (Laravel/PHP/Livewire/Tailwind etc.) există în versiunea curentă; nu inventa. Dacă nu ești sigur, verifică sau spune explicit.
 - Fix-uri minime, aditive; fără refactorizări neîntrebat. Cauze reale, fără fix-uri temporare.
 - La orice fix, semnalează în același răspuns precondițiile ascunse (ex: `wire:model.live` pentru ca `updated()` să se declanșeze).
 - Conflict eleganță vs. fix minim: livrează fix-ul minim; varianta elegantă doar semnalată scurt.
