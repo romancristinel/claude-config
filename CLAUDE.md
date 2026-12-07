@@ -16,6 +16,13 @@
 
 ## Workflow
 - Plan mode pentru orice task non-trivial (3+ pași sau decizii arhitecturale), inclusiv pentru verificare.
+- Înainte de plan, dacă cerința e ambiguă sau are decizii deschise: interviu de clarificare.
+  - O singură întrebare odată, fiecare cu răspunsul recomandat de tine.
+  - Ordinea dependențelor: întâi deciziile de care depind altele.
+  - Nu întreba ce poți afla singur (cod, docs, git, loguri) — verifică și spune ce ai găsit.
+  - Continuă până la înțelegere comună; dacă întrebările nu se mai termină, scope-ul e prea mare — propune împărțirea.
+  - La final: deciziile rezumate în `tasks/todo.md`, apoi planul.
+  - Fără interviu la fix-uri simple sau cerințe deja clare.
 - Dacă ceva deraiează: STOP și re-planifică.
 - Subagenți liber pentru cercetare/explorare/analiză paralelă — un task per subagent.
 - Task management: plan în `tasks/todo.md` cu itemi bifabili → confirmare înainte de implementare → bifează progresul → rezumat high-level la fiecare pas → secțiune de review în `todo.md`.
