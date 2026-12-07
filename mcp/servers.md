@@ -4,6 +4,13 @@ Regulă: un server = un singur loc de definire.
 
 | Server | Definit în | Disponibil în | Note |
 |---|---|---|---|
-| _exemplu_ | `claude_desktop_config.json` | Desktop Chat, Desktop Code (WSL, rulează pe Windows), CLI după `add-from-claude-desktop` | |
-| _exemplu_ | `.mcp.json` (repo proiect) | CLI, Desktop Code WSL | doar cod |
-| _exemplu_ | connector claude.ai | Chat, Cowork, Code | remote/SaaS |
+| Claude Docs | connector claude.ai | Chat, Cowork, Code (CLI + Desktop) | sincronizat prin cont |
+| Google Drive | connector claude.ai | Chat, Cowork, Code (CLI + Desktop) | sincronizat prin cont |
+| Slack | plugin `slack@claude-plugins-official` (`settings.json` → `enabledPlugins`) | CLI | pluginurile nu merg în sesiunile WSL din Desktop; în chat Slack vine ca connector claude.ai |
+
+Fără MCP local: `claude_desktop_config.json` nu există; niciun `.mcp.json` în proiecte (verificat 2026-12-07).
+
+## Adăugare server nou
+- SaaS/remote → connector în claude.ai (apare automat peste tot).
+- Doar pentru un proiect → `.mcp.json` în repo-ul proiectului (commit).
+- Local, pentru toate proiectele din WSL → `claude mcp add --scope user …` și notat aici.
