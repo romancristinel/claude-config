@@ -1,0 +1,17 @@
+{
+  "env": {},
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "modelSettings": {},
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
+  "theme": "auto",
+  "editorMode": "vim",
+  "voiceEnabled": true,
+  "enabledPlugins": {
+    "slack@claude-plugins-official": true
+  }
+}
